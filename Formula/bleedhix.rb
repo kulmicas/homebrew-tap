@@ -1,9 +1,9 @@
 class Bleedhix < Formula
   desc "Modal terminal editor with Helix-style keys"
   homepage "https://github.com/kulmicas/bleedhix"
-  url "https://github.com/kulmicas/bleedhix/releases/download/v0.1.1/bleedhix-0.1.1-macos-arm64.tar.gz"
-  version "0.1.1"
-  sha256 "a978e1d19f0342327616b4727e8b3037cef902fc69adb0d9ebb98c2a4c0c4dad"
+  url "https://github.com/kulmicas/bleedhix/releases/download/v0.1.2/bleedhix-0.1.2-macos-arm64.tar.gz"
+  version "0.1.2"
+  sha256 "853ff797612ec4938fc378894cce3742c25b0005fa10512c5cf6906957695395"
   license "MPL-2.0"
 
   depends_on arch: :arm64
